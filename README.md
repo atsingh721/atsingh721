@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**atsingh721/atsingh721** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Ashutosh Singh! 👋
 
-Here are some ideas to get you started:
+### 💻 Aspiring Software Engineer | Full Stack Developer | AI Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a B.Tech Computer Science student passionate about
+building real-world applications and exploring Artificial Intelligence.
+
+- 🌱 Learning Java, Python, Django, React and AI/ML
+- 💡 Interested in Full Stack Development and AI integration
+- 🎯 Goal: Become a skilled Software Engineer
+- 📍 Jaipur, India
+
+### 🛠️ Tech Stack
+
+**Languages**
+- Java
+- Python
+- JavaScript
+- SQL
+
+**Frontend**
+- HTML
+- CSS
+- React.js
+- TypeScript
+
+**Backend**
+- Django
+- Node.js
+
+**Tools**
+- Git & GitHub
+- VS Code
+- MySQL
+
+### 📊 GitHub Goals
+
+- Build real-world projects
+- Contribute to open source
+- Improve DSA and problem-solving
+- Learn new technologies
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/atsingh721
+
+---
+⭐ Thanks for visiting my profile!
+
